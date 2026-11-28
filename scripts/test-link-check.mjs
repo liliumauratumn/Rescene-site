@@ -7,6 +7,7 @@ const runWith = async ({ urls, fetchImpl }) => {
   const result = await runLinkCheck({
     urls,
     fetchImpl,
+    wait: async () => {},
     checkStatic: async () => [],
     appendSummary: async (summary) => { summaries.push(summary); },
   });
@@ -38,15 +39,30 @@ assert.match(transientNetwork.summary, /通信エラー/);
 
 const dnsError = new TypeError('fetch failed');
 dnsError.cause = Object.assign(new Error('getaddrinfo ENOTFOUND'), { code: 'ENOTFOUND' });
+let transientDnsAttempts = 0;
+const recoveredDns = await runWith({
+  urls: ['https://recovered.example.invalid/'],
+  fetchImpl: async () => {
+    transientDnsAttempts += 1;
+    if (transientDnsAttempts < 3) throw dnsError;
+    return response(200);
+  },
+});
+assert.equal(recoveredDns.result.exitCode, 0, '再試行で復旧したDNS失敗がfailureになりました。');
+assert.equal(transientDnsAttempts, 3, 'DNS失敗が所定回数再試行されていません。');
+
+let persistentDnsAttempts = 0;
 const brokenLinks = await runWith({
   urls: ['https://missing.example.invalid/', 'https://dns.example.invalid/'],
   fetchImpl: async (url) => {
     if (url.includes('missing')) return response(404);
+    persistentDnsAttempts += 1;
     throw dnsError;
   },
 });
 assert.equal(brokenLinks.result.exitCode, 1, '404またはDNS失敗をfailureとして扱っていません。');
 assert.equal(brokenLinks.result.failures.length, 2);
+assert.equal(persistentDnsAttempts, 3, '継続するDNS失敗を再試行後にfailureとしていません。');
 assert.match(brokenLinks.summary, /404 https:\/\/missing\.example\.invalid\//);
 assert.match(brokenLinks.summary, /DNS解決失敗 https:\/\/dns\.example\.invalid\//);
 

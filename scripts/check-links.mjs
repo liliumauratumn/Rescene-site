@@ -4,6 +4,7 @@ import { publicSourceUrls, readJson, rootDir, unique } from './lib/content-utils
 
 const accessRestrictedStatuses = new Set([403, 429]);
 const dnsErrorCodes = new Set(['EAI_AGAIN', 'ENODATA', 'ENOTFOUND']);
+const delay = (milliseconds) => new Promise((resolveDelay) => setTimeout(resolveDelay, milliseconds));
 
 const errorCode = (error) => {
   let current = error;
@@ -33,25 +34,41 @@ export const classifyLinkResponse = ({ url, response, error }) => {
   return null;
 };
 
-export const checkExternalUrls = async ({ urls, fetchImpl = fetch, concurrency = 4 }) => {
+export const checkExternalUrls = async ({
+  urls,
+  fetchImpl = fetch,
+  concurrency = 4,
+  dnsMaxAttempts = 3,
+  dnsRetryDelayMs = 1_000,
+  wait = delay,
+}) => {
   const warnings = [];
   const failures = [];
   const checkUrl = async (url) => {
-    try {
-      const response = await fetchImpl(url, {
-        method: 'GET',
-        redirect: 'follow',
-        headers: { 'user-agent': 'RESCENE-FANSITE-LinkCheck/1.0 (+https://rescene.jp)' },
-        signal: AbortSignal.timeout(25_000),
-      });
-      await response.body?.cancel();
-      const result = classifyLinkResponse({ url, response });
-      if (result?.severity === 'warning') warnings.push(result.message);
-      if (result?.severity === 'failure') failures.push(result.message);
-    } catch (error) {
-      const result = classifyLinkResponse({ url, error });
-      if (result.severity === 'warning') warnings.push(result.message);
-      if (result.severity === 'failure') failures.push(result.message);
+    for (let attempt = 1; attempt <= dnsMaxAttempts; attempt += 1) {
+      try {
+        const response = await fetchImpl(url, {
+          method: 'GET',
+          redirect: 'follow',
+          headers: { 'user-agent': 'RESCENE-FANSITE-LinkCheck/1.0 (+https://rescene.jp)' },
+          signal: AbortSignal.timeout(25_000),
+        });
+        await response.body?.cancel();
+        const result = classifyLinkResponse({ url, response });
+        if (result?.severity === 'warning') warnings.push(result.message);
+        if (result?.severity === 'failure') failures.push(result.message);
+        return;
+      } catch (error) {
+        const isDnsError = dnsErrorCodes.has(errorCode(error));
+        if (isDnsError && attempt < dnsMaxAttempts) {
+          await wait(dnsRetryDelayMs);
+          continue;
+        }
+        const result = classifyLinkResponse({ url, error });
+        if (result.severity === 'warning') warnings.push(result.message);
+        if (result.severity === 'failure') failures.push(result.message);
+        return;
+      }
     }
   };
 
@@ -119,6 +136,7 @@ const appendWorkflowSummary = async (summary) => {
 export const runLinkCheck = async ({
   urls,
   fetchImpl = fetch,
+  wait = delay,
   checkStatic = checkStaticOutput,
   appendSummary = appendWorkflowSummary,
 } = {}) => {
@@ -126,6 +144,7 @@ export const runLinkCheck = async ({
   const { warnings, failures: externalFailures } = await checkExternalUrls({
     urls: targetUrls,
     fetchImpl,
+    wait,
   });
   const failures = [...externalFailures, ...await checkStatic()];
   const summary = formatLinkSummary({ urlCount: targetUrls.length, warnings, failures });
