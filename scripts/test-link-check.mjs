@@ -15,6 +15,7 @@ const runWith = async ({ urls, fetchImpl }) => {
 };
 
 const temporaryUrls = {
+  'https://tixcraft.com/activity/detail/26_aaa': 401,
   'https://x.com/RESCENEofficial': 403,
   'https://www.instagram.com/rescene_official/': 429,
   'https://kissent.jp/contents/news/rescene': 503,
@@ -25,7 +26,8 @@ const warningOnly = await runWith({
 });
 assert.equal(warningOnly.result.exitCode, 0, 'warningのみでcheck:linksが失敗しました。');
 assert.deepEqual(warningOnly.result.failures, []);
-assert.equal(warningOnly.result.warnings.length, 3);
+assert.equal(warningOnly.result.warnings.length, 4);
+assert.match(warningOnly.summary, /401（アクセス制限）/);
 assert.match(warningOnly.summary, /503（外部サイトの一時的な障害） https:\/\/kissent\.jp\/contents\/news\/rescene/);
 assert.match(warningOnly.summary, /403（アクセス制限）/);
 assert.match(warningOnly.summary, /429（アクセス制限）/);

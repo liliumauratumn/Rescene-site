@@ -2,7 +2,7 @@ import { access, appendFile, readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { publicSourceUrls, readJson, rootDir, unique } from './lib/content-utils.mjs';
 
-const accessRestrictedStatuses = new Set([403, 429]);
+const accessRestrictedStatuses = new Set([401, 403, 429]);
 const dnsErrorCodes = new Set(['EAI_AGAIN', 'ENODATA', 'ENOTFOUND']);
 const delay = (milliseconds) => new Promise((resolveDelay) => setTimeout(resolveDelay, milliseconds));
 
