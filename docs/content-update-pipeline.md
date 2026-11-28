@@ -4,7 +4,7 @@
 
 ScheduleとNewsは別の時刻・ブランチ・Pull Requestで更新します。`main`への直接pushとActionsからの`vercel --prod`は行いません。VercelのGit連携が`main`へのマージを検出してProduction buildを開始します。
 
-- Schedule: JST 09:17、15:17、21:17に`.github/workflows/update-schedule.yml`を実行します。安全条件をすべて満たす場合は`automation/schedule-update`の機械PRを検証後にsquash mergeします。人間の操作は不要です。
+- ScheduleはJST 09:17、15:17、21:17に実行します。`automation/schedule-publish` の機械PRで安全な差分を検証後にsquash mergeします。確認候補は `automation/schedule-update` のレビューPRに集めます。
 - News: JST 10:37、16:37、22:37に`.github/workflows/update-news.yml`を実行します。`automation/news-review`へ候補または承認済み本文を積み、必ず人間が確認するPRとして止めます。
 
 ## 自動公開と候補の境界
@@ -24,12 +24,12 @@ ScheduleとNewsは別の時刻・ブランチ・Pull Requestで更新します�
 - 先頭sourceがRESCENE公式Mnet Plusカレンダーである
 - 公式source IDで既存項目と一意に照合できる、または明確な新規予定である
 - 既存予定の削除・日付変更を含まない
-- 未解決のSchedule確認候補がない
+- 自動で変更する項目が未解決のSchedule確認候補と重複せず、事前確認が必要な既存項目を含まない
 - 1回の追加・安全な更新が5件以下である
 - Schedule以外のデータを変更していない
 - 安全判定テスト、schema validation、型検査、lint、build、主要リンク検査がすべて成功する
 
-5件を超える変更、公式予定の消失、日付変更、同一イベントの曖昧一致、非一次情報を検出した場合は`[Schedule review]` PRに切り替え、自動マージしません。既存Scheduleの`scheduled`から`completed`への状態更新や、同じ公式source IDに対する日付以外の変更は安全な更新として扱います。レビューPRが未解決の間は、後続のSchedule更新も自動マージしません。
+公式予定の消失、日付変更、同一イベントの曖昧一致は `[Schedule review]` PRで確認します。レビュー中でも、影響を受けない公式予定は公開ブランチで同期します。公開できる変更が5件を超えるときは確認日だけを自動更新し、予定の差分をレビューPRで確認します。既存Scheduleの`scheduled`から`completed`への状態更新や、同じ公式source IDに対する日付以外の変更は安全な更新として扱います。
 
 ## 出典と更新日
 
@@ -50,7 +50,7 @@ npm run update
 
 一時的に収集開始日・終了日を変える場合は `UPDATE_START_DATE=YYYY-MM-DD` と `UPDATE_END_DATE=YYYY-MM-DD` を指定できます。通常は開始日を2026-08-09、終了日を実行日から120日後として扱います。
 
-`npm run verify` はSchedule安全判定テスト、データ検証、型検査、lint、静的build、sitemapと主要外部リンクの検査を実行します。`npm run update`はNewsとScheduleの両方をローカルで収集した後に同じ検証を行います。アクセス制限（403、429）、外部サイトの5xx、一時的な通信エラーは警告です。DNS解決失敗は同じURLを最大3回確認し、全回失敗した場合だけ失敗とします。404・410・その他の4xxも失敗です。
+`npm run verify` はSchedule安全判定テスト、データ検証、型検査、lint、静的build、sitemapと主要外部リンクの検査を実行します。`npm run update`はNewsとScheduleの両方をローカルで収集した後に同じ検証を行います。アクセス制限（401、403、429）、外部サイトの5xx、一時的な通信エラーは警告です。DNS解決失敗は同じURLを最大3回確認し、全回失敗した場合だけ失敗とします。404・410・その他の4xxも失敗です。
 
 ## GitHub / Vercelの初期設定
 
