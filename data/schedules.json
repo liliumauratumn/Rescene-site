@@ -150,7 +150,7 @@
     "region": "KR",
     "prefecture": null,
     "venue": null,
-    "status": "scheduled",
+    "status": "completed",
     "applicationStartAt": null,
     "applicationEndAt": null,
     "saleStartAt": null,
@@ -166,10 +166,10 @@
         "label": "RESCENE公式スケジュール",
         "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b002a95a938105b2805bb9b",
         "type": "official_calendar",
-        "verifiedAt": "2026-11-21"
+        "verifiedAt": "2026-12-02"
       }
     ],
-    "verifiedAt": "2026-11-21",
+    "verifiedAt": "2026-12-02",
     "dedupeKeys": [
       "source:mnet-calendar:6b002a95a938105b2805bb9b",
       "event:와키윌리팝업스토어:2026-12-01"
