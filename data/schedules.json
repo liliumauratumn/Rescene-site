@@ -99,7 +99,7 @@
     "region": "TW",
     "prefecture": null,
     "venue": "高雄国家体育場",
-    "status": "scheduled",
+    "status": "completed",
     "applicationStartAt": null,
     "applicationEndAt": null,
     "saleStartAt": null,
@@ -115,22 +115,22 @@
         "label": "RESCENE公式スケジュール",
         "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6a98f652301866263741bcec",
         "type": "official_calendar",
-        "verifiedAt": "2026-09-03"
+        "verifiedAt": "2026-12-06"
       },
       {
         "label": "AAA公式チケット案内",
         "url": "https://tixcraft.com/activity/detail/26_aaa",
         "type": "event_organizer",
-        "verifiedAt": "2026-11-21"
+        "verifiedAt": "2026-12-06"
       },
       {
         "label": "AAA主催 Star News",
         "url": "https://www.starnewskorea.com/music/2026/07/30/2026073004034296136",
         "type": "event_organizer",
-        "verifiedAt": "2026-11-21"
+        "verifiedAt": "2026-12-06"
       }
     ],
-    "verifiedAt": "2026-11-21",
+    "verifiedAt": "2026-12-06",
     "dedupeKeys": [
       "source:mnet-calendar:6a98f652301866263741bcec",
       "event:aaa2026inkaohsiung:2026-12-05"
