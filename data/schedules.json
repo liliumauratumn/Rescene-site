@@ -1,11 +1,89 @@
 [
   {
+    "id": "mnet-calendar-6b1bc230cec03038848ccd89",
+    "title": "2027 RESCENE CONCERT IN SEOUL <NOTES : BLOOMING>",
+    "startAt": "2027-02-19T00:00:00+09:00",
+    "endAt": "2027-02-19T23:59:59+09:00",
+    "timezone": "Asia/Tokyo",
+    "type": "performance",
+    "region": "KR",
+    "prefecture": null,
+    "venue": null,
+    "status": "scheduled",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "saleStartAt": null,
+    "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/02?eventId=6b1bc230cec03038848ccd89",
+    "sourceId": "6b1bc230cec03038848ccd89",
+    "sourceIds": [
+      "6b1bc230cec03038848ccd89"
+    ],
+    "sourceName": "RESCENE Official / Mnet Plus",
+    "sourceLabel": "RESCENE公式スケジュール",
+    "sources": [
+      {
+        "label": "RESCENE公式スケジュール",
+        "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/02?eventId=6b1bc230cec03038848ccd89",
+        "type": "official_calendar",
+        "verifiedAt": "2026-12-12"
+      }
+    ],
+    "verifiedAt": "2026-12-12",
+    "dedupeKeys": [
+      "source:mnet-calendar:6b1bc230cec03038848ccd89",
+      "event:2027resceneconcertinseoulnotesblooming:2027-02-19"
+    ],
+    "originalTitle": "2027 RESCENE CONCERT IN SEOUL <NOTES : BLOOMING>",
+    "allDay": true,
+    "autoManaged": true,
+    "verificationStatus": "confirmed"
+  },
+  {
+    "id": "mnet-calendar-6b1bc554cec03038848ccd91",
+    "title": "2026 MBC 방송연예대상",
+    "startAt": "2026-12-29T20:50:00+09:00",
+    "endAt": null,
+    "timezone": "Asia/Tokyo",
+    "type": "broadcast",
+    "region": "KR",
+    "prefecture": null,
+    "venue": null,
+    "status": "scheduled",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "saleStartAt": null,
+    "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b1bc554cec03038848ccd91",
+    "sourceId": "6b1bc554cec03038848ccd91",
+    "sourceIds": [
+      "6b1bc554cec03038848ccd91"
+    ],
+    "sourceName": "RESCENE Official / Mnet Plus",
+    "sourceLabel": "RESCENE公式スケジュール",
+    "sources": [
+      {
+        "label": "RESCENE公式スケジュール",
+        "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b1bc554cec03038848ccd91",
+        "type": "official_calendar",
+        "verifiedAt": "2026-12-12"
+      }
+    ],
+    "verifiedAt": "2026-12-12",
+    "dedupeKeys": [
+      "source:mnet-calendar:6b1bc554cec03038848ccd91",
+      "event:2026mbc방송연예대상:2026-12-29"
+    ],
+    "originalTitle": "2026 MBC 방송연예대상",
+    "allDay": false,
+    "autoManaged": true,
+    "verificationStatus": "confirmed"
+  },
+  {
     "id": "mnet-calendar-6af50e7574c3d63faa38c626",
-    "title": "2026 SBS 가요대전",
+    "title": "2026 SBS 가요대전 30th",
     "startAt": "2026-12-24T00:00:00+09:00",
     "endAt": "2026-12-24T23:59:59+09:00",
     "timezone": "Asia/Tokyo",
-    "type": "performance",
+    "type": "broadcast",
     "region": "KR",
     "prefecture": null,
     "venue": "KINTEX",
@@ -25,28 +103,28 @@
         "label": "RESCENE公式スケジュール",
         "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6af50e7574c3d63faa38c626",
         "type": "official_calendar",
-        "verifiedAt": "2026-11-12"
+        "verifiedAt": "2026-12-12"
       },
       {
         "label": "SBS公式発表",
         "url": "https://news.sbs.co.kr/news/endPage.do?newsId=N1008837439",
         "type": "official_broadcaster",
-        "verifiedAt": "2026-11-21"
+        "verifiedAt": "2026-12-12"
       }
     ],
-    "verifiedAt": "2026-11-21",
+    "verifiedAt": "2026-12-12",
     "dedupeKeys": [
       "source:mnet-calendar:6af50e7574c3d63faa38c626",
-      "event:2026sbs가요대전:2026-12-24"
+      "event:2026sbs가요대전30th:2026-12-24"
     ],
-    "originalTitle": "2026 SBS 가요대전",
+    "originalTitle": "2026 SBS 가요대전 30th",
     "allDay": true,
     "autoManaged": true,
     "verificationStatus": "confirmed"
   },
   {
     "id": "mnet-calendar-6adc139b5aa3932ecf5898af",
-    "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
+    "title": "2026 뮤직뱅크 글로벌 페스티벌 in JAPAN",
     "startAt": "2026-12-13T17:00:00+09:00",
     "endAt": null,
     "timezone": "Asia/Tokyo",
@@ -70,21 +148,60 @@
         "label": "RESCENE公式スケジュール",
         "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6adc139b5aa3932ecf5898af",
         "type": "official_calendar",
-        "verifiedAt": "2026-10-24"
+        "verifiedAt": "2026-12-12"
       },
       {
         "label": "公演主催者 公式サイト",
         "url": "https://music-bank.jp/",
         "type": "event_organizer",
-        "verifiedAt": "2026-11-21"
+        "verifiedAt": "2026-12-12"
       }
     ],
-    "verifiedAt": "2026-10-24",
+    "verifiedAt": "2026-12-12",
     "dedupeKeys": [
       "source:mnet-calendar:6adc139b5aa3932ecf5898af",
-      "event:2026musicbankglobalfestivalinjapan:2026-12-13"
+      "event:2026뮤직뱅크글로벌페스티벌injapan:2026-12-13"
     ],
-    "originalTitle": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
+    "originalTitle": "2026 뮤직뱅크 글로벌 페스티벌 in JAPAN",
+    "allDay": false,
+    "autoManaged": true,
+    "verificationStatus": "confirmed"
+  },
+  {
+    "id": "mnet-calendar-6b1bc40ecec03038848ccd90",
+    "title": "MBC <놀면 뭐하니? '95 서울가요제>",
+    "startAt": "2026-12-12T18:30:00+09:00",
+    "endAt": null,
+    "timezone": "Asia/Tokyo",
+    "type": "broadcast",
+    "region": "KR",
+    "prefecture": null,
+    "venue": null,
+    "status": "scheduled",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "saleStartAt": null,
+    "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b1bc40ecec03038848ccd90",
+    "sourceId": "6b1bc40ecec03038848ccd90",
+    "sourceIds": [
+      "6b1bc40ecec03038848ccd90"
+    ],
+    "sourceName": "RESCENE Official / Mnet Plus",
+    "sourceLabel": "RESCENE公式スケジュール",
+    "sources": [
+      {
+        "label": "RESCENE公式スケジュール",
+        "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b1bc40ecec03038848ccd90",
+        "type": "official_calendar",
+        "verifiedAt": "2026-12-12"
+      }
+    ],
+    "verifiedAt": "2026-12-12",
+    "dedupeKeys": [
+      "source:mnet-calendar:6b1bc40ecec03038848ccd90",
+      "event:mbc놀면뭐하니95서울가요제:2026-12-12"
+    ],
+    "originalTitle": "MBC <놀면 뭐하니? '95 서울가요제>",
     "allDay": false,
     "autoManaged": true,
     "verificationStatus": "confirmed"
