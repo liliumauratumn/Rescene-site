@@ -177,7 +177,7 @@
     "region": "KR",
     "prefecture": null,
     "venue": null,
-    "status": "scheduled",
+    "status": "completed",
     "applicationStartAt": null,
     "applicationEndAt": null,
     "saleStartAt": null,
@@ -193,10 +193,10 @@
         "label": "RESCENE公式スケジュール",
         "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b1bc40ecec03038848ccd90",
         "type": "official_calendar",
-        "verifiedAt": "2026-12-12"
+        "verifiedAt": "2026-12-13"
       }
     ],
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-13",
     "dedupeKeys": [
       "source:mnet-calendar:6b1bc40ecec03038848ccd90",
       "event:mbc놀면뭐하니95서울가요제:2026-12-12"
