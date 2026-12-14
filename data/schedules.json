@@ -39,6 +39,45 @@
     "verificationStatus": "confirmed"
   },
   {
+    "id": "mnet-calendar-6b1ff66923e427634b1f403b",
+    "title": "2026 MBC 가요대제전",
+    "startAt": "2026-12-31T00:00:00+09:00",
+    "endAt": "2026-12-31T23:59:59+09:00",
+    "timezone": "Asia/Tokyo",
+    "type": "broadcast",
+    "region": "KR",
+    "prefecture": null,
+    "venue": null,
+    "status": "scheduled",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "saleStartAt": null,
+    "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b1ff66923e427634b1f403b",
+    "sourceId": "6b1ff66923e427634b1f403b",
+    "sourceIds": [
+      "6b1ff66923e427634b1f403b"
+    ],
+    "sourceName": "RESCENE Official / Mnet Plus",
+    "sourceLabel": "RESCENE公式スケジュール",
+    "sources": [
+      {
+        "label": "RESCENE公式スケジュール",
+        "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b1ff66923e427634b1f403b",
+        "type": "official_calendar",
+        "verifiedAt": "2026-12-14"
+      }
+    ],
+    "verifiedAt": "2026-12-14",
+    "dedupeKeys": [
+      "source:mnet-calendar:6b1ff66923e427634b1f403b",
+      "event:2026mbc가요대제전:2026-12-31"
+    ],
+    "originalTitle": "2026 MBC 가요대제전",
+    "allDay": true,
+    "autoManaged": true,
+    "verificationStatus": "confirmed"
+  },
+  {
     "id": "mnet-calendar-6b1bc554cec03038848ccd91",
     "title": "2026 MBC 방송연예대상",
     "startAt": "2026-12-29T20:50:00+09:00",
@@ -132,7 +171,7 @@
     "region": "JP",
     "prefecture": "東京都",
     "venue": "MUFGスタジアム（国立競技場）",
-    "status": "scheduled",
+    "status": "completed",
     "applicationStartAt": null,
     "applicationEndAt": null,
     "saleStartAt": null,
@@ -148,16 +187,16 @@
         "label": "RESCENE公式スケジュール",
         "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6adc139b5aa3932ecf5898af",
         "type": "official_calendar",
-        "verifiedAt": "2026-12-12"
+        "verifiedAt": "2026-12-14"
       },
       {
         "label": "公演主催者 公式サイト",
         "url": "https://music-bank.jp/",
         "type": "event_organizer",
-        "verifiedAt": "2026-12-12"
+        "verifiedAt": "2026-12-14"
       }
     ],
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-14",
     "dedupeKeys": [
       "source:mnet-calendar:6adc139b5aa3932ecf5898af",
       "event:2026뮤직뱅크글로벌페스티벌injapan:2026-12-13"
