@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -98,6 +98,38 @@ try {
 
   await writeFile(syncPath, `${JSON.stringify(nextSync, null, 2)}\n`);
   assert.equal(git('status', '--porcelain'), '', '同じ確認日の再実行で不要差分が生じました。');
+
+  await cp(resolve(rootDir, 'scripts'), join(tempDir, 'scripts'), { recursive: true });
+  const pendingPath = join(tempDir, 'data/pending/schedules.json');
+  const pending = [{ id: 'needs-review', status: 'candidate', sourceId: 'held' }];
+  await writeFile(pendingPath, `${JSON.stringify(pending, null, 2)}\n`);
+  const setup = join(tempDir, 'mock-calendar.mjs');
+  await writeFile(setup, `
+    globalThis.fetch = async () => new Response(JSON.stringify({
+      events: ['held', 'safe'].map((id) => ({
+        id, title: id, allDay: true, startAtAllDay: '2026-08-28', label: { name: '방송' },
+      })),
+    }));
+  `);
+  for (const limit of [0, 5]) {
+    execFileSync(process.execPath, ['--import', setup, 'scripts/update-schedule.mjs'], {
+      cwd: tempDir,
+      env: {
+        ...process.env,
+        UPDATE_START_DATE: '2026-08-01',
+        UPDATE_END_DATE: '2026-08-31',
+        SCHEDULE_PUBLISH_ONLY: 'true',
+        MAX_SAFE_SCHEDULE_CHANGES: String(limit),
+        SCHEDULE_UPDATE_REPORT: join(tempDir, 'report.json'),
+      },
+    });
+    const schedules = JSON.parse(await readFile(join(tempDir, 'data/schedules.json'), 'utf8'));
+    assert.deepEqual(schedules.map(({ sourceId }) => sourceId), limit ? ['safe'] : []);
+    assert.deepEqual(JSON.parse(await readFile(pendingPath, 'utf8')), pending);
+    const report = JSON.parse(await readFile(join(tempDir, 'report.json'), 'utf8'));
+    assert.equal(report.requiresReview, false);
+    assert.equal(report.appliedChangeCount, limit ? 1 : 0);
+  }
 } finally {
   await rm(tempDir, { recursive: true, force: true });
 }

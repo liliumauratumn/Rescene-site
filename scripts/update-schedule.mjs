@@ -26,6 +26,7 @@ const today = tokyoDate();
 const startDate = process.env.UPDATE_START_DATE ?? '2026-08-09';
 const endDate = process.env.UPDATE_END_DATE ?? addDays(today, 120);
 const maxSafeChanges = Number(process.env.MAX_SAFE_SCHEDULE_CHANGES ?? 5);
+const publishOnly = process.env.SCHEDULE_PUBLISH_ONLY === 'true';
 
 const toTokyoDateTime = (value) => {
   const parts = new Intl.DateTimeFormat('en-CA', {
@@ -185,6 +186,7 @@ for (const record of records) {
     matchedExistingIds.add(existing.id);
     const fields = changedScheduleFields(existing, record);
     if (fields.length === 0) {
+      if (publishOnly) continue;
       record.verifiedAt = existing.verifiedAt;
       record.sources = record.sources.map((source) => {
         const oldSource = existing.sources?.find(
@@ -313,11 +315,40 @@ for (const existing of schedules.filter((item) => item.autoManaged)) {
   });
 }
 
-nextSchedules.sort((a, b) =>
+const primarySourceOnly = records.every(isPrimaryScheduleSource);
+const pendingCandidates = nextPending.filter((item) => item.status === 'candidate');
+const blockedRecords = pendingCandidates.flatMap((item) =>
+  [item.existingSchedule, item.proposedSchedule, item].filter(Boolean),
+);
+const blockedIds = new Set(blockedRecords.flatMap((item) =>
+  [item.id, item.sourceId, ...(item.sourceIds ?? [])].filter(Boolean),
+));
+const previousById = new Map(schedules.map((item) => [item.id, item]));
+const publishableChanges = publishOnly ? appliedChanges.filter(({ id }) => {
+  const record = nextSchedules.find((item) => item.id === id);
+  return record.verificationStatus === 'confirmed' &&
+    previousById.get(id)?.verificationStatus !== 'verify_before_publish' &&
+    ![id, ...record.sourceIds].some((key) => blockedIds.has(key)) &&
+    !blockedRecords.some((item) => isPotentialSameSchedule(item, record));
+}) : appliedChanges;
+const publishedChanges = publishOnly && (
+  !primarySourceOnly || publishableChanges.length > maxSafeChanges
+) ? [] : publishableChanges;
+const publishedIds = new Set(publishedChanges.map(({ id }) => id));
+const publicSchedules = publishOnly
+  ? nextSchedules.flatMap((item) => {
+    if (publishedIds.has(item.id)) return [item];
+    const previous = previousById.get(item.id);
+    return previous ? [previous] : [];
+  })
+  : nextSchedules;
+
+publicSchedules.sort((a, b) =>
   (b.startAt ?? '').localeCompare(a.startAt ?? '') || a.id.localeCompare(b.id),
 );
-const publicChanged = await writeJsonIfChanged('data/schedules.json', nextSchedules);
-const pendingChanged = await writeJsonIfChanged(
+const publicChanged = (!publishOnly || publishedChanges.length > 0) &&
+  await writeJsonIfChanged('data/schedules.json', publicSchedules);
+const pendingChanged = !publishOnly && await writeJsonIfChanged(
   'data/pending/schedules.json',
   nextPending.sort((a, b) =>
     (b.discoveredAt ?? '').localeCompare(a.discoveredAt ?? '') || a.id.localeCompare(b.id),
@@ -329,13 +360,12 @@ const syncChanged = await writeJsonIfChanged('data/schedule-sync.json', {
 });
 await updateDatasetDate('schedules', publicChanged);
 
-const blockingPendingCount = nextPending.filter((item) => item.status === 'candidate').length;
-const primarySourceOnly = records.every(isPrimaryScheduleSource);
+const blockingPendingCount = pendingCandidates.length;
 const safety = scheduleSafetyDecision({
   publicChanged,
   syncChanged,
-  blockingPendingCount,
-  appliedChangeCount: appliedChanges.length,
+  blockingPendingCount: publishOnly ? 0 : blockingPendingCount,
+  appliedChangeCount: publishedChanges.length,
   maxSafeChanges,
   primarySourceOnly,
 });
@@ -346,13 +376,13 @@ const report = {
   publicChanged,
   pendingChanged,
   syncChanged,
-  appliedChangeCount: appliedChanges.length,
-  addedCount: appliedChanges.filter((item) => item.kind === 'added').length,
-  updatedCount: appliedChanges.filter((item) => item.kind === 'updated').length,
+  appliedChangeCount: publishedChanges.length,
+  addedCount: publishedChanges.filter((item) => item.kind === 'added').length,
+  updatedCount: publishedChanges.filter((item) => item.kind === 'updated').length,
   maxSafeChanges,
   reviewCandidateCount: reviewCandidates.length,
   blockingPendingCount,
-  appliedChanges,
+  appliedChanges: publishedChanges,
   reviewCandidateTypes: [...new Set(reviewCandidates.map((item) => item.candidateType))],
   ...safety,
 };
@@ -361,5 +391,5 @@ if (process.env.SCHEDULE_UPDATE_REPORT) {
 }
 
 console.log(
-  `Schedule更新: 公式 ${records.length}件、適用 ${appliedChanges.length}件、確認候補 ${reviewCandidates.length}件、公開データ変更 ${publicChanged ? 'あり' : 'なし'}、自動反映 ${report.autoMergeEligible ? '可' : '不可'}`,
+  `Schedule更新: 公式 ${records.length}件、適用 ${publishedChanges.length}件、確認候補 ${reviewCandidates.length}件、公開データ変更 ${publicChanged ? 'あり' : 'なし'}、自動反映 ${report.autoMergeEligible ? '可' : '不可'}`,
 );
