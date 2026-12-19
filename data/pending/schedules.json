@@ -1,5 +1,100 @@
 [
   {
+    "id": "uncertain-match-6b2624d66b56d679f264eb77-2026-12-19",
+    "status": "candidate",
+    "candidateType": "uncertain_match",
+    "title": "MBC <놀면 뭐하니? '95 서울가요제>",
+    "eventDate": "2026-12-19",
+    "sourceId": "6b2624d66b56d679f264eb77",
+    "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b2624d66b56d679f264eb77",
+    "sourceName": "RESCENE Official / Mnet Plus",
+    "sourceType": "official_calendar",
+    "discoveredAt": "2026-12-19",
+    "existingSchedule": {
+      "id": "mnet-calendar-6b1bc40ecec03038848ccd90",
+      "title": "MBC <놀면 뭐하니? '95 서울가요제>",
+      "startAt": "2026-12-12T18:30:00+09:00",
+      "endAt": null,
+      "timezone": "Asia/Tokyo",
+      "type": "broadcast",
+      "region": "KR",
+      "prefecture": null,
+      "venue": null,
+      "status": "completed",
+      "applicationStartAt": null,
+      "applicationEndAt": null,
+      "saleStartAt": null,
+      "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b1bc40ecec03038848ccd90",
+      "sourceId": "6b1bc40ecec03038848ccd90",
+      "sourceIds": [
+        "6b1bc40ecec03038848ccd90"
+      ],
+      "sourceName": "RESCENE Official / Mnet Plus",
+      "sourceLabel": "RESCENE公式スケジュール",
+      "sources": [
+        {
+          "label": "RESCENE公式スケジュール",
+          "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b1bc40ecec03038848ccd90",
+          "type": "official_calendar",
+          "verifiedAt": "2026-12-13"
+        }
+      ],
+      "verifiedAt": "2026-12-13",
+      "dedupeKeys": [
+        "source:mnet-calendar:6b1bc40ecec03038848ccd90",
+        "event:mbc놀면뭐하니95서울가요제:2026-12-12"
+      ],
+      "originalTitle": "MBC <놀면 뭐하니? '95 서울가요제>",
+      "allDay": false,
+      "autoManaged": true,
+      "verificationStatus": "confirmed"
+    },
+    "proposedSchedule": {
+      "id": "mnet-calendar-6b2624d66b56d679f264eb77",
+      "title": "MBC <놀면 뭐하니? '95 서울가요제>",
+      "startAt": "2026-12-19T18:30:00+09:00",
+      "endAt": null,
+      "timezone": "Asia/Tokyo",
+      "type": "broadcast",
+      "region": "KR",
+      "prefecture": null,
+      "venue": null,
+      "status": "scheduled",
+      "applicationStartAt": null,
+      "applicationEndAt": null,
+      "saleStartAt": null,
+      "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b2624d66b56d679f264eb77",
+      "sourceId": "6b2624d66b56d679f264eb77",
+      "sourceIds": [
+        "6b2624d66b56d679f264eb77"
+      ],
+      "sourceName": "RESCENE Official / Mnet Plus",
+      "sourceLabel": "RESCENE公式スケジュール",
+      "sources": [
+        {
+          "label": "RESCENE公式スケジュール",
+          "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b2624d66b56d679f264eb77",
+          "type": "official_calendar",
+          "verifiedAt": "2026-12-19"
+        }
+      ],
+      "verifiedAt": "2026-12-19",
+      "dedupeKeys": [
+        "source:mnet-calendar:6b2624d66b56d679f264eb77",
+        "event:mbc놀면뭐하니95서울가요제:2026-12-19"
+      ],
+      "originalTitle": "MBC <놀면 뭐하니? '95 서울가요제>",
+      "allDay": false,
+      "autoManaged": true,
+      "verificationStatus": "confirmed"
+    },
+    "dedupeKeys": [
+      "source:mnet-calendar:6b2624d66b56d679f264eb77",
+      "event:mbc놀면뭐하니95서울가요제:2026-12-19"
+    ],
+    "reason": "公式source IDは一致しませんが、既存予定とタイトル・日付または一部source IDが近いため、同一イベントか人間が確認します。"
+  },
+  {
     "id": "uncertain-match-6af69afeb12b5508a503cc7c-2026-11-13",
     "status": "candidate",
     "candidateType": "uncertain_match",
