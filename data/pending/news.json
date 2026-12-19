@@ -1,5 +1,22 @@
 [
   {
+    "id": "mnet-notice-6b265ad2140801308a09598e",
+    "status": "candidate",
+    "candidateType": "official_notice",
+    "title": "날 위한 이별 - 미나미 of RESCENE OUT NOW ",
+    "publishedAt": "2026-12-19",
+    "eventDate": null,
+    "sourceId": "6b265ad2140801308a09598e",
+    "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/community/board/67a5c573036dc37e1e6d248c/post/6b265ad2140801308a09598e",
+    "sourceName": "RESCENE Official / Mnet Plus",
+    "sourceType": "official_notice",
+    "discoveredAt": "2026-12-19",
+    "dedupeKeys": [
+      "source:mnet-notice:6b265ad2140801308a09598e"
+    ],
+    "reason": "公式Noticeで検出。日本語本文、日付、関連作品を人間が確認してからapprovedに変更します。"
+  },
+  {
     "id": "mnet-notice-6b05a88ba076dc06b4f6804e",
     "status": "candidate",
     "candidateType": "official_notice",
