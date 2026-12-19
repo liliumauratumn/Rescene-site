@@ -39,12 +39,90 @@
     "verificationStatus": "confirmed"
   },
   {
+    "id": "mnet-calendar-6b253f8f294fb048de2c3a17",
+    "title": "제3회 디 어워즈 (D AWARDS 2027)",
+    "startAt": "2027-01-16T00:00:00+09:00",
+    "endAt": "2027-01-16T23:59:59+09:00",
+    "timezone": "Asia/Tokyo",
+    "type": "performance",
+    "region": "KR",
+    "prefecture": null,
+    "venue": null,
+    "status": "scheduled",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "saleStartAt": null,
+    "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01?eventId=6b253f8f294fb048de2c3a17",
+    "sourceId": "6b253f8f294fb048de2c3a17",
+    "sourceIds": [
+      "6b253f8f294fb048de2c3a17"
+    ],
+    "sourceName": "RESCENE Official / Mnet Plus",
+    "sourceLabel": "RESCENE公式スケジュール",
+    "sources": [
+      {
+        "label": "RESCENE公式スケジュール",
+        "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01?eventId=6b253f8f294fb048de2c3a17",
+        "type": "official_calendar",
+        "verifiedAt": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19",
+    "dedupeKeys": [
+      "source:mnet-calendar:6b253f8f294fb048de2c3a17",
+      "event:제3회디어워즈dawards2027:2027-01-16"
+    ],
+    "originalTitle": "제3회 디 어워즈 (D AWARDS 2027)",
+    "allDay": true,
+    "autoManaged": true,
+    "verificationStatus": "confirmed"
+  },
+  {
+    "id": "mnet-calendar-6b253f062ed338050cf97250",
+    "title": "제41회 골든디스크 어워즈",
+    "startAt": "2027-01-10T20:00:00+09:00",
+    "endAt": null,
+    "timezone": "Asia/Tokyo",
+    "type": "performance",
+    "region": "KR",
+    "prefecture": null,
+    "venue": null,
+    "status": "scheduled",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "saleStartAt": null,
+    "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01?eventId=6b253f062ed338050cf97250",
+    "sourceId": "6b253f062ed338050cf97250",
+    "sourceIds": [
+      "6b253f062ed338050cf97250"
+    ],
+    "sourceName": "RESCENE Official / Mnet Plus",
+    "sourceLabel": "RESCENE公式スケジュール",
+    "sources": [
+      {
+        "label": "RESCENE公式スケジュール",
+        "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01?eventId=6b253f062ed338050cf97250",
+        "type": "official_calendar",
+        "verifiedAt": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19",
+    "dedupeKeys": [
+      "source:mnet-calendar:6b253f062ed338050cf97250",
+      "event:제41회골든디스크어워즈:2027-01-10"
+    ],
+    "originalTitle": "제41회 골든디스크 어워즈",
+    "allDay": false,
+    "autoManaged": true,
+    "verificationStatus": "confirmed"
+  },
+  {
     "id": "mnet-calendar-6b1ff66923e427634b1f403b",
     "title": "2026 MBC 가요대제전",
     "startAt": "2026-12-31T00:00:00+09:00",
     "endAt": "2026-12-31T23:59:59+09:00",
     "timezone": "Asia/Tokyo",
-    "type": "broadcast",
+    "type": "performance",
     "region": "KR",
     "prefecture": null,
     "venue": null,
@@ -64,10 +142,10 @@
         "label": "RESCENE公式スケジュール",
         "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b1ff66923e427634b1f403b",
         "type": "official_calendar",
-        "verifiedAt": "2026-12-14"
+        "verifiedAt": "2026-12-19"
       }
     ],
-    "verifiedAt": "2026-12-14",
+    "verifiedAt": "2026-12-19",
     "dedupeKeys": [
       "source:mnet-calendar:6b1ff66923e427634b1f403b",
       "event:2026mbc가요대제전:2026-12-31"
@@ -78,8 +156,47 @@
     "verificationStatus": "confirmed"
   },
   {
+    "id": "mnet-calendar-6b254087294fb048de2c3a18",
+    "title": "KBS2 <2026 뮤직뱅크 글로벌 페스티벌 in JAPAN>",
+    "startAt": "2026-12-30T20:30:00+09:00",
+    "endAt": null,
+    "timezone": "Asia/Tokyo",
+    "type": "broadcast",
+    "region": "KR",
+    "prefecture": null,
+    "venue": null,
+    "status": "scheduled",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "saleStartAt": null,
+    "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b254087294fb048de2c3a18",
+    "sourceId": "6b254087294fb048de2c3a18",
+    "sourceIds": [
+      "6b254087294fb048de2c3a18"
+    ],
+    "sourceName": "RESCENE Official / Mnet Plus",
+    "sourceLabel": "RESCENE公式スケジュール",
+    "sources": [
+      {
+        "label": "RESCENE公式スケジュール",
+        "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b254087294fb048de2c3a18",
+        "type": "official_calendar",
+        "verifiedAt": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19",
+    "dedupeKeys": [
+      "source:mnet-calendar:6b254087294fb048de2c3a18",
+      "event:kbs22026뮤직뱅크글로벌페스티벌injapan:2026-12-30"
+    ],
+    "originalTitle": "KBS2 <2026 뮤직뱅크 글로벌 페스티벌 in JAPAN>",
+    "allDay": false,
+    "autoManaged": true,
+    "verificationStatus": "confirmed"
+  },
+  {
     "id": "mnet-calendar-6b1bc554cec03038848ccd91",
-    "title": "2026 MBC 방송연예대상",
+    "title": "2026 MBC 방송연예대상 MC&시상자",
     "startAt": "2026-12-29T20:50:00+09:00",
     "endAt": null,
     "timezone": "Asia/Tokyo",
@@ -103,15 +220,54 @@
         "label": "RESCENE公式スケジュール",
         "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b1bc554cec03038848ccd91",
         "type": "official_calendar",
-        "verifiedAt": "2026-12-12"
+        "verifiedAt": "2026-12-19"
       }
     ],
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "dedupeKeys": [
       "source:mnet-calendar:6b1bc554cec03038848ccd91",
-      "event:2026mbc방송연예대상:2026-12-29"
+      "event:2026mbc방송연예대상mc시상자:2026-12-29"
     ],
-    "originalTitle": "2026 MBC 방송연예대상",
+    "originalTitle": "2026 MBC 방송연예대상 MC&시상자",
+    "allDay": false,
+    "autoManaged": true,
+    "verificationStatus": "confirmed"
+  },
+  {
+    "id": "mnet-calendar-6b2546ca294fb048de2c3a1b",
+    "title": "40주년 2026 KBS 연예대상 축하 공연",
+    "startAt": "2026-12-26T21:20:00+09:00",
+    "endAt": null,
+    "timezone": "Asia/Tokyo",
+    "type": "performance",
+    "region": "KR",
+    "prefecture": null,
+    "venue": null,
+    "status": "scheduled",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "saleStartAt": null,
+    "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b2546ca294fb048de2c3a1b",
+    "sourceId": "6b2546ca294fb048de2c3a1b",
+    "sourceIds": [
+      "6b2546ca294fb048de2c3a1b"
+    ],
+    "sourceName": "RESCENE Official / Mnet Plus",
+    "sourceLabel": "RESCENE公式スケジュール",
+    "sources": [
+      {
+        "label": "RESCENE公式スケジュール",
+        "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b2546ca294fb048de2c3a1b",
+        "type": "official_calendar",
+        "verifiedAt": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19",
+    "dedupeKeys": [
+      "source:mnet-calendar:6b2546ca294fb048de2c3a1b",
+      "event:40주년2026kbs연예대상축하공연:2026-12-26"
+    ],
+    "originalTitle": "40주년 2026 KBS 연예대상 축하 공연",
     "allDay": false,
     "autoManaged": true,
     "verificationStatus": "confirmed"
@@ -122,7 +278,7 @@
     "startAt": "2026-12-24T00:00:00+09:00",
     "endAt": "2026-12-24T23:59:59+09:00",
     "timezone": "Asia/Tokyo",
-    "type": "broadcast",
+    "type": "performance",
     "region": "KR",
     "prefecture": null,
     "venue": "KINTEX",
@@ -142,22 +298,100 @@
         "label": "RESCENE公式スケジュール",
         "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6af50e7574c3d63faa38c626",
         "type": "official_calendar",
-        "verifiedAt": "2026-12-12"
+        "verifiedAt": "2026-12-19"
       },
       {
         "label": "SBS公式発表",
         "url": "https://news.sbs.co.kr/news/endPage.do?newsId=N1008837439",
         "type": "official_broadcaster",
-        "verifiedAt": "2026-12-12"
+        "verifiedAt": "2026-12-19"
       }
     ],
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "dedupeKeys": [
       "source:mnet-calendar:6af50e7574c3d63faa38c626",
       "event:2026sbs가요대전30th:2026-12-24"
     ],
     "originalTitle": "2026 SBS 가요대전 30th",
     "allDay": true,
+    "autoManaged": true,
+    "verificationStatus": "confirmed"
+  },
+  {
+    "id": "mnet-calendar-6b253e482ed338050cf9724f",
+    "title": "ENA  <카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만? (카우몰)",
+    "startAt": "2026-12-18T20:30:00+09:00",
+    "endAt": null,
+    "timezone": "Asia/Tokyo",
+    "type": "broadcast",
+    "region": "KR",
+    "prefecture": null,
+    "venue": null,
+    "status": "completed",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "saleStartAt": null,
+    "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b253e482ed338050cf9724f",
+    "sourceId": "6b253e482ed338050cf9724f",
+    "sourceIds": [
+      "6b253e482ed338050cf9724f"
+    ],
+    "sourceName": "RESCENE Official / Mnet Plus",
+    "sourceLabel": "RESCENE公式スケジュール",
+    "sources": [
+      {
+        "label": "RESCENE公式スケジュール",
+        "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b253e482ed338050cf9724f",
+        "type": "official_calendar",
+        "verifiedAt": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19",
+    "dedupeKeys": [
+      "source:mnet-calendar:6b253e482ed338050cf9724f",
+      "event:ena카드한장에우정이흔들리는줄은몰랐습니다만카우몰:2026-12-18"
+    ],
+    "originalTitle": "ENA  <카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만? (카우몰)",
+    "allDay": false,
+    "autoManaged": true,
+    "verificationStatus": "confirmed"
+  },
+  {
+    "id": "mnet-calendar-6b254520294fb048de2c3a1a",
+    "title": "Mnet <MY FIRST MAMA>",
+    "startAt": "2026-12-14T18:00:00+09:00",
+    "endAt": null,
+    "timezone": "Asia/Tokyo",
+    "type": "broadcast",
+    "region": "KR",
+    "prefecture": null,
+    "venue": null,
+    "status": "completed",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "saleStartAt": null,
+    "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b254520294fb048de2c3a1a",
+    "sourceId": "6b254520294fb048de2c3a1a",
+    "sourceIds": [
+      "6b254520294fb048de2c3a1a"
+    ],
+    "sourceName": "RESCENE Official / Mnet Plus",
+    "sourceLabel": "RESCENE公式スケジュール",
+    "sources": [
+      {
+        "label": "RESCENE公式スケジュール",
+        "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b254520294fb048de2c3a1a",
+        "type": "official_calendar",
+        "verifiedAt": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19",
+    "dedupeKeys": [
+      "source:mnet-calendar:6b254520294fb048de2c3a1a",
+      "event:mnetmyfirstmama:2026-12-14"
+    ],
+    "originalTitle": "Mnet <MY FIRST MAMA>",
+    "allDay": false,
     "autoManaged": true,
     "verificationStatus": "confirmed"
   },
@@ -298,7 +532,7 @@
   },
   {
     "id": "mnet-calendar-6b002a95a938105b2805bb9b",
-    "title": "와키윌리 팝업스토어",
+    "title": "와키윌리 X 원이 팝업 - 윈터 홈파티",
     "startAt": "2026-12-01T00:00:00+09:00",
     "endAt": "2026-12-01T23:59:59+09:00",
     "timezone": "Asia/Tokyo",
@@ -322,15 +556,15 @@
         "label": "RESCENE公式スケジュール",
         "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b002a95a938105b2805bb9b",
         "type": "official_calendar",
-        "verifiedAt": "2026-12-02"
+        "verifiedAt": "2026-12-19"
       }
     ],
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-19",
     "dedupeKeys": [
       "source:mnet-calendar:6b002a95a938105b2805bb9b",
-      "event:와키윌리팝업스토어:2026-12-01"
+      "event:와키윌리x원이팝업윈터홈파티:2026-12-01"
     ],
-    "originalTitle": "와키윌리 팝업스토어",
+    "originalTitle": "와키윌리 X 원이 팝업 - 윈터 홈파티",
     "allDay": true,
     "autoManaged": true,
     "verificationStatus": "confirmed"
