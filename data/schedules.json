@@ -117,6 +117,45 @@
     "verificationStatus": "confirmed"
   },
   {
+    "id": "mnet-calendar-6b30d74c7d80b527df5a9a1d",
+    "title": "MBC <전지적 참견 시점>",
+    "startAt": "2027-01-02T23:10:00+09:00",
+    "endAt": null,
+    "timezone": "Asia/Tokyo",
+    "type": "broadcast",
+    "region": "KR",
+    "prefecture": null,
+    "venue": null,
+    "status": "scheduled",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "saleStartAt": null,
+    "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01?eventId=6b30d74c7d80b527df5a9a1d",
+    "sourceId": "6b30d74c7d80b527df5a9a1d",
+    "sourceIds": [
+      "6b30d74c7d80b527df5a9a1d"
+    ],
+    "sourceName": "RESCENE Official / Mnet Plus",
+    "sourceLabel": "RESCENE公式スケジュール",
+    "sources": [
+      {
+        "label": "RESCENE公式スケジュール",
+        "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01?eventId=6b30d74c7d80b527df5a9a1d",
+        "type": "official_calendar",
+        "verifiedAt": "2026-12-27"
+      }
+    ],
+    "verifiedAt": "2026-12-27",
+    "dedupeKeys": [
+      "source:mnet-calendar:6b30d74c7d80b527df5a9a1d",
+      "event:mbc전지적참견시점:2027-01-02"
+    ],
+    "originalTitle": "MBC <전지적 참견 시점>",
+    "allDay": false,
+    "autoManaged": true,
+    "verificationStatus": "confirmed"
+  },
+  {
     "id": "mnet-calendar-6b1ff66923e427634b1f403b",
     "title": "2026 MBC 가요대제전",
     "startAt": "2026-12-31T00:00:00+09:00",
