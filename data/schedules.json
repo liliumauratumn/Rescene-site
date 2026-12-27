@@ -360,7 +360,7 @@
     "region": "KR",
     "prefecture": null,
     "venue": null,
-    "status": "scheduled",
+    "status": "completed",
     "applicationStartAt": null,
     "applicationEndAt": null,
     "saleStartAt": null,
@@ -376,10 +376,10 @@
         "label": "RESCENE公式スケジュール",
         "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b2546ca294fb048de2c3a1b",
         "type": "official_calendar",
-        "verifiedAt": "2026-12-19"
+        "verifiedAt": "2026-12-27"
       }
     ],
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-27",
     "dedupeKeys": [
       "source:mnet-calendar:6b2546ca294fb048de2c3a1b",
       "event:40주년2026kbs연예대상축하공연:2026-12-26"
