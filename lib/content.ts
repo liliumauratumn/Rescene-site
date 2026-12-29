@@ -8,6 +8,7 @@ import starterVideoData from '@/data/starter-videos.json';
 import scheduleSyncData from '@/data/schedule-sync.json';
 import { categoryLabels } from '@/lib/content-display';
 import { deriveNextJapanSchedule } from '@/lib/next-japan';
+import { getJapanDate } from '@/lib/schedule-timing';
 import type {
   JapanActivity,
   Member,
@@ -63,6 +64,7 @@ export const schedules = (scheduleData as Schedule[])
 export const nextJapanSchedule = deriveNextJapanSchedule(
   schedules,
   scheduleSyncData.checkedAt,
+  getJapanDate(),
 );
 export const japanActivities = (japanActivityData as JapanActivity[])
   .filter((activity) => isPublicVerificationStatus(activity.verificationStatus))
