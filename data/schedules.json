@@ -360,7 +360,7 @@
     "region": "KR",
     "prefecture": null,
     "venue": null,
-    "status": "scheduled",
+    "status": "completed",
     "applicationStartAt": null,
     "applicationEndAt": null,
     "saleStartAt": null,
@@ -376,10 +376,10 @@
         "label": "RESCENE公式スケジュール",
         "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b1bc554cec03038848ccd91",
         "type": "official_calendar",
-        "verifiedAt": "2026-12-19"
+        "verifiedAt": "2026-12-30"
       }
     ],
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-30",
     "dedupeKeys": [
       "source:mnet-calendar:6b1bc554cec03038848ccd91",
       "event:2026mbc방송연예대상mc시상자:2026-12-29"
@@ -399,7 +399,7 @@
     "region": "KR",
     "prefecture": null,
     "venue": null,
-    "status": "scheduled",
+    "status": "completed",
     "applicationStartAt": null,
     "applicationEndAt": null,
     "saleStartAt": null,
@@ -415,10 +415,10 @@
         "label": "RESCENE公式スケジュール",
         "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b2a1072cc7f1f2547bff0b5",
         "type": "official_calendar",
-        "verifiedAt": "2026-12-22"
+        "verifiedAt": "2026-12-30"
       }
     ],
-    "verifiedAt": "2026-12-22",
+    "verifiedAt": "2026-12-30",
     "dedupeKeys": [
       "source:mnet-calendar:6b2a1072cc7f1f2547bff0b5",
       "event:2026mbc가요대제전사전녹화:2026-12-29"
