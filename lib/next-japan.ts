@@ -33,12 +33,13 @@ export type NextJapanSchedule = {
 export const deriveNextJapanSchedule = (
   schedules: Schedule[],
   checkedAt: string,
+  referenceDate = checkedAt,
 ): NextJapanSchedule => {
   const nextSchedule = schedules
     .filter((item) =>
       item.region === 'JP' &&
       item.startAt !== null &&
-      item.startAt.slice(0, 10) >= checkedAt &&
+      item.startAt.slice(0, 10) >= referenceDate &&
       upcomingStatuses.has(item.status),
     )
     .sort((a, b) =>
@@ -50,7 +51,9 @@ export const deriveNextJapanSchedule = (
       status: 'none_announced',
       statusLabel: '発表なし',
       title: '現在、確認済みの次回日本予定はありません',
-      description: `${formatDateJa(checkedAt)}時点で、確認した公式・主催者情報では次回の日本予定を確認できていません。新しい公式発表を確認後に更新します。`,
+      description: referenceDate === checkedAt
+        ? `${formatDateJa(checkedAt)}時点で、確認した公式・主催者情報では次回の日本予定を確認できていません。新しい公式発表を確認後に更新します。`
+        : `確認済みの公式・主催者情報に本日以降の日本予定はありません。最終確認日は${formatDateJa(checkedAt)}です。新しい公式発表を確認後に更新します。`,
       checkedAt,
       scheduleId: null,
     };
