@@ -126,7 +126,7 @@
     "region": "KR",
     "prefecture": null,
     "venue": null,
-    "status": "scheduled",
+    "status": "completed",
     "applicationStartAt": null,
     "applicationEndAt": null,
     "saleStartAt": null,
@@ -142,10 +142,10 @@
         "label": "RESCENE公式スケジュール",
         "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01?eventId=6b30d74c7d80b527df5a9a1d",
         "type": "official_calendar",
-        "verifiedAt": "2026-12-27"
+        "verifiedAt": "2027-01-03"
       }
     ],
-    "verifiedAt": "2026-12-27",
+    "verifiedAt": "2027-01-03",
     "dedupeKeys": [
       "source:mnet-calendar:6b30d74c7d80b527df5a9a1d",
       "event:mbc전지적참견시점:2027-01-02"
